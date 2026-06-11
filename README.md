@@ -4,18 +4,6 @@ Portal académico con autenticación basada en Laravel Breeze, personalizado con
 
 ---
 
-## Información del estudiante
-
-| Campo           |                              Detalle                                      |
-|-----------------|---------------------------------------------------------------------------|
-| **Nombre**      | Clyder Remmy Moreira Quispe                                               |
-| **GitHub**      | https://github.com/Remmy002/portal-breeze.git                             |
-| **Materia**     | INF560 - Desarrollo Web Backend                                           |
-| **Docente**     | M. Sc. Huáscar Fedor Gonzales Guzmán                                      |
-| **Guía**        | Nº 8 - Autenticación con Laravel Breeze y Personalización del Starter Kit |
-
----
-
 ## Tecnologías utilizadas
 
 - Laravel 13
